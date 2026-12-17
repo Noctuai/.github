@@ -4,7 +4,7 @@
 
 **Przemysłowa Analityka Wideo AI 100% On-Premise dla Istniejących Kamer CCTV** — wczesna detekcja ognia i dymu w halach, monitoring tuneli drogowych i kolejowych, bezpieczeństwo BHP (PPE, upadki, strefy), reguły z promptu tekstowego oraz inspekcja zdjęć OCR/QR działające lokalnie na serwerach Linux / Docker z kartami NVIDIA GPU (**bez chmury i bez dostępu do internetu**).
 
-Strona WWW: **[noctuai.com/pl](https://noctuai.com/pl/)** · Dokumentacja: **[noctuai.com/pl/docs](https://noctuai.com/pl/docs/)** · Darmowy Trial 30 Dni: **[noctuai.com/pl/pricing](https://noctuai.com/pl/pricing/)**
+Strona WWW: **[noctuai.com/pl](https://noctuai.com/pl/)** · Dokumentacja: **[noctuai.com/pl/docs](https://noctuai.com/pl/docs/)** · Poradnik Skilli AI: **[noctuai.com/pl/docs/agent-skills-and-toolkits](https://noctuai.com/pl/docs/agent-skills-and-toolkits/)** · Darmowy Trial 30 Dni: **[noctuai.com/pl/pricing](https://noctuai.com/pl/pricing/)**
 
 ---
 
