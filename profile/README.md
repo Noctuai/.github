@@ -4,7 +4,7 @@
 
 **100% On-Premise Industrial AI Video Analytics for Existing CCTV Cameras** — early fire & smoke detection, highway & rail tunnel monitoring, EHS/PPE & lone-worker fall safety, plain-text prompt rules, and OCR/QR asset inspection running locally on Linux, Docker, and NVIDIA GPUs with **zero cloud dependency**.
 
-Website: **[noctuai.com](https://noctuai.com/)** · Technical Docs: **[noctuai.com/docs](https://noctuai.com/docs/)** · Agent Skills Guide: **[noctuai.com/docs/agent-skills-and-toolkits](https://noctuai.com/docs/agent-skills-and-toolkits/)** · 30-Day Free Trial: **[noctuai.com/pricing](https://noctuai.com/pricing/)**
+Website: **[noctuai.com](https://noctuai.com/)** · Technical Docs: **[noctuai.com/docs](https://noctuai.com/docs/)** · Agent Skills Guide: **[noctuai.com/docs/agent-skills-and-toolkits](https://noctuai.com/docs/agent-skills-and-toolkits/)** · 30-Day Free Trial: **[noctuai.com/pricing](https://noctuai.com/pricing/)** · LinkedIn: **[linkedin.com/company/noctuaicom](https://www.linkedin.com/company/noctuaicom/)**
 
 ---
 
